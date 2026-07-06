@@ -1,3 +1,4 @@
+http://localhost:5173/
 # Digital Twin Earth
 
 Digital Twin Earth is an enterprise React application for planetary monitoring across climate, orbital, aviation, weather, seismic, wildfire, and analytics workflows.
